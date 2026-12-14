@@ -1,0 +1,24 @@
+{
+  "week": "2026-12-20",
+  "stories": [
+    {
+      "key": "tau-igem-gold-cernal",
+      "added": "2026-12-14",
+      "tag": "Science",
+      "teaser": "Tel Aviv University students win gold at the world’s synthetic-biology contest",
+      "headline": "Tel Aviv University students win gold at iGEM in Paris for an engine that helps program living cells",
+      "why": "A gold medal among more than 450 teams; their circuits worked in bacteria, yeast and human cells.",
+      "source_lang": "he",
+      "texts": [
+        "A team of Tel Aviv University students has come home from Paris with a gold medal.\n\nAt iGEM, the international synthetic-biology competition with more than 450 teams, they presented CERNAL, a “compiler-like engine” for designing RNA logic circuits that program living cells. They showed their circuits working in E. coli bacteria, baker’s yeast and human cell lines.\n\n#Israel #Science #Students #Biotech",
+        "450+ teams. One gold medal for Tel Aviv University.\n\nAt iGEM in Paris, the TAU team, led by captain Ziv Bentolila and supervised by Prof. Tamir Tuller of the Faculty of Engineering, won gold for CERNAL, software for designing circuits in living cells. It also reached the final of the Best Software category.\n\nA patent has been filed through Ramot, TAU’s commercialization company.\n\n#Israel #Science #Students #Biotech",
+        "Can you program a living cell the way you program a computer?\n\nTel Aviv University students built CERNAL, an engine that turns designs into RNA logic circuits, and demonstrated them in bacteria, yeast and human cells. It earned them a gold medal at iGEM, the world’s big synthetic-biology competition in Paris, among more than 450 teams.\n\nThey are now writing up the results in a scientific paper.\n\n#Israel #Science #Students #Biotech"
+      ],
+      "source": "https://www.ynet.co.il/environment-science/article/by2uixolql",
+      "source_name": "Ynet (Hebrew), Dec 12, 2026",
+      "site": "ynet.co.il",
+      "og_title": "זהב לסטודנטים מאונ' תל אביב ב-iGEM על פיתוח מנוע חישובי לתכנות תאים חיים",
+      "og_image": "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/Bk8eFXix7l/Bk8eFXix7l_0_0_1489_1117_0_x-large.jpg"
+    }
+  ]
+}
