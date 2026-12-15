@@ -19,6 +19,43 @@
       "site": "ynet.co.il",
       "og_title": "זהב לסטודנטים מאונ' תל אביב ב-iGEM על פיתוח מנוע חישובי לתכנות תאים חיים",
       "og_image": "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/12/Bk8eFXix7l/Bk8eFXix7l_0_0_1489_1117_0_x-large.jpg"
+    },
+    {
+      "key": "customed-fda-clearance",
+      "added": "2026-12-15",
+      "tag": "Health tech",
+      "teaser": "A Sheba spinout’s 3D surgery-planning software gets FDA clearance",
+      "headline": "CustoMED, a spinout of Sheba Medical Center, wins FDA clearance for its 3D orthopedic surgical visualization software",
+      "why": "FDA-cleared software for reviewing patient-specific surgical guide designs; already used at Hasharon Hospital.",
+      "texts": [
+        "Every patient is different. Why shouldn’t their surgical plan be?\n\nCustoMED, a spinout from the ARC innovation center at Israel’s Sheba Medical Center, has won US FDA clearance for its 3D surgical visualization software for personalized orthopedic implant planning.\n\n“We founded CustoMED to enable personalisation in orthopaedic surgery at scale,” says co-founder and CEO Or Benifla.\n\n#Israel #HealthTech #Surgery #Innovation",
+        "From a standard CT scan to a 3D, patient-specific surgical plan.\n\nThat’s what Israeli company CustoMED’s AI platform does, along with 3D surgical guide designs that surgeons and 3D labs can review and approve together. Its 3D surgical visualization software has now been cleared by the US FDA.\n\nEarlier this month, Hasharon Hospital used CustoMED’s technology in its first-ever surgery of its kind, a 3D-guided shoulder replacement.\n\n#Israel #HealthTech #Surgery #Innovation",
+        "What if every joint surgery came with its own custom plan?\n\nCustoMED, born at Sheba Medical Center’s ARC innovation center, turns CT images into 3D patient-specific plans and surgical guide designs. Its 3D visualization software just received FDA clearance in the US.\n\n“Receiving FDA clearance lets us expand our technology to surgeons and patients across the US,” says CEO Or Benifla.\n\n#Israel #HealthTech #Surgery #Innovation"
+      ],
+      "source": "https://www.medicaldevice-network.com/news/customed-lands-fda-clearance-for-3d-orthopaedic-surgery-software/",
+      "source_name": "Medical Device Network, Dec 9, 2026",
+      "site": "medicaldevice-network.com",
+      "og_title": "CustoMED lands FDA clearance for 3D orthopaedic surgery software",
+      "og_image": "https://www.medicaldevice-network.com/wp-content/uploads/sites/23/2026/12/shutterstock_2607645223-430x241.jpg"
+    },
+    {
+      "key": "weizmann-camera-hears-objects",
+      "added": "2026-12-15",
+      "tag": "Science",
+      "teaser": "A Weizmann camera that “hears” music through everyday objects",
+      "headline": "Weizmann scientists build a camera that reconstructs music from the tiny vibrations of everyday objects",
+      "why": "Presented at CVPR 2026: tens of thousands of frames per second from a device built for about 2,000.",
+      "source_lang": "he",
+      "texts": [
+        "Can you hear a song just by filming a drum?\n\nAt the Weizmann Institute of Science, Dr. Mark Sheinin’s lab built a camera that projects a laser onto a grid of points on an object and films its subtle vibrations. A new physics-based algorithm then reconstructs the music that was playing nearby.\n\n“Instead of imitating human abilities, we are developing a superhuman ability to see,” says Sheinin.\n\n#Israel #Science #Innovation #Weizmann",
+        "Tens of thousands of frames per second, from a device designed to record about 2,000.\n\nThat’s the trick behind a new Weizmann Institute camera that “listens” to objects. Researchers played short music clips quietly from 1.5 meters away, filmed objects like a drum and a laptop, and reconstructed the songs from their vibrations, with better audio quality than existing methods on all metrics.\n\n#Israel #Science #Innovation #Weizmann",
+        "Every object around you vibrates when music plays.\n\nWeizmann Institute researchers Dr. Shai Bagon and Matan Kichler, in Dr. Mark Sheinin’s lab, found a way to film those vibrations with a laser grid and turn them back into sound. The study was presented at CVPR 2026, a leading computer-vision conference.\n\nIt works best on objects you can knock on, like a drum.\n\n#Israel #Science #Innovation #Weizmann"
+      ],
+      "source": "https://www.ynet.co.il/environment-science/article/syu1j1agmx",
+      "source_name": "Ynet (Hebrew), Dec 14, 2026",
+      "site": "ynet.co.il",
+      "og_title": "רואים את הקולות: המצלמה שיודעת להאזין לחפצים דוממים",
+      "og_image": "https://ynet-pic1.yit.co.il/cdn-cgi/image/f=auto,w=740,q=75/picserver6/crop_images/2026/12/14/SJxBuhyagQx/SJxBuhyagQx_0_0_1600_1067_0_x-large.jpg"
     }
   ]
 }

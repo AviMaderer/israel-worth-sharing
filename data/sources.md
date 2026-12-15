@@ -37,6 +37,9 @@ Rule: no more than 2 stories from the same outlet in any one run.
 - University of Haifa (haifa.ac.il)
 - EurekAlert (eurekalert.org), filtered to Israeli institutions
 
+## Medtech trade press
+- Medical Device Network (medicaldevice-network.com), AuntMinnie (auntminnie.com), PR Newswire Israel (prnewswire.com/il): FDA clearances for Israeli medtech
+
 ## Hospitals
 - Sheba Medical Center, Hadassah, Rambam, Tel Aviv Sourasky (Ichilov), Shaare Zedek, Schneider Children's
 - Hadassah stories page (hadassah.org/story)
