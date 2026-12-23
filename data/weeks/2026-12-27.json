@@ -56,6 +56,42 @@
       "site": "ynet.co.il",
       "og_title": "המבצע להצלת לונה הטריגונית, שלקתה בסרטן",
       "og_image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/S1jJYgHWQx/S1jJYgHWQx_0_0_900_1600_0_x-large.jpg"
+    },
+    {
+      "key": "medieval-key-lime-bar-ilan",
+      "added": "2026-12-23",
+      "tag": "Archaeology",
+      "teaser": "A 750-year-old lime, forgotten in a storeroom for decades",
+      "headline": "A 750-year-old lime, overlooked in storage for decades, reveals how exotic fruits reached the Land of Israel",
+      "why": "Radiocarbon-dated to 1246–1302 CE; published in the Israel Antiquities Authority’s journal ’Atiqot.",
+      "texts": [
+        "In 2019, on a routine tour of an archaeological storeroom, Bar-Ilan University’s Prof. Zohar Amar noticed a small, dried citrus fruit.\n\nIt had been found in a Judean Desert cave in 1953 and sat unnoticed for nearly seven decades. Now he and Prof. Yoel Melamed have identified it as a Key lime from the 13th century.\n\n“This is an extraordinary find,” says Amar.\n\n#Israel #Archaeology #History #Food",
+        "1246 to 1302 CE. That’s when radiocarbon dating places a tiny dried lime found in a Judean Desert cave in 1953.\n\nBar-Ilan University researchers Zohar Amar and Yoel Melamed identified it as a Key lime, with 11 segments and two seeds, and say it is the first physical evidence that this sour lime was grown in the region in medieval times.\n\nPublished in the IAA journal ’Atiqot.\n\n#Israel #Archaeology #History #Food",
+        "How did limes, bananas and sugarcane reach Middle Eastern kitchens?\n\nA 750-year-old lime offers a clue. Found in 1953 and forgotten in a storeroom, it was spotted by Bar-Ilan’s Prof. Zohar Amar, who with Prof. Yoel Melamed showed it was cultivated locally in the Middle Ages.\n\n“It’s the same thing you’d find in a spice store in Jerusalem or Tel Aviv today,” says Amar.\n\n#Israel #Archaeology #History #Food"
+      ],
+      "source": "https://www.timesofisrael.com/medieval-lime-found-in-desert-cave-sheds-light-on-how-exotic-fruits-reached-israel/",
+      "source_name": "The Times of Israel, Dec 21, 2026",
+      "site": "timesofisrael.com",
+      "og_title": "Medieval lime found in desert cave sheds light on how exotic fruits reached Israel",
+      "og_image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20170208__LI3VC__v1__HighRes__GermanyFoodFairFruitLogistica.jpg"
+    },
+    {
+      "key": "bar-ilan-zebrafish-oxygen-toxicity",
+      "added": "2026-12-23",
+      "tag": "Science",
+      "teaser": "Tiny fish help Israeli scientists see what too much oxygen does to the brain",
+      "headline": "Bar-Ilan scientists use zebrafish and a miniature pressure chamber to watch oxygen toxicity in the brain",
+      "why": "Published in The Journal of Neuroscience: excess oxygen weakened the blood-brain barrier, and noradrenaline helped calm it.",
+      "texts": [
+        "“For over 100 years, oxygen toxicity has been a black box,” says Prof. Lior Appelbaum of Bar-Ilan University.\n\nHis team built a miniature pressure chamber to watch live zebrafish larvae under high-pressure oxygen. They saw it weaken the blood-brain barrier and set off seizure-like bursts in brain cells, and found that noradrenaline helped calm them.\n\nThe study is published in The Journal of Neuroscience.\n\n#Israel #Science #Neuroscience #Research",
+        "Zebrafish share roughly 70% of their genes with humans.\n\nThat’s why Bar-Ilan University researchers used tiny zebrafish larvae, in a custom-built pressure chamber, to see how excess oxygen affects the brain, an issue for divers and patients in hyperbaric oxygen therapy. Fish lacking noradrenaline had stronger seizure-like activity and took longer to recover.\n\n“The brain seemed to fight back,” says Prof. Lior Appelbaum.\n\n#Israel #Science #Neuroscience #Research",
+        "What happens inside the brain when you breathe too much oxygen under pressure?\n\nIsraeli scientists led by Bar-Ilan University’s Prof. Lior Appelbaum watched it happen live, in zebrafish larvae inside a miniature pressure chamber. The effects were reversible in the fish, and further research will test whether the findings apply to people.\n\nPublished in The Journal of Neuroscience.\n\n#Israel #Science #Neuroscience #Research"
+      ],
+      "source": "https://www.timesofisrael.com/peering-into-zebrafish-brains-israeli-scientists-dive-into-effects-of-excessive-oxygen/",
+      "source_name": "The Times of Israel, Dec 21, 2026",
+      "site": "timesofisrael.com",
+      "og_title": "Peering into zebrafish brains, Israeli scientists dive into effects of excessive oxygen",
+      "og_image": "https://static-cdn.toi-media.com/www/uploads/2026/12/DUAL-1uuuii-640x400.jpeg"
     }
   ]
 }
